@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉLÉGANCE — Салон красоты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">ÉLÉGANCE</a>
+        <nav class="navigation">
+            <a href="#about">О салоне</a>
+            <a href="#services">Услуги</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <a href="#contacts" class="header-button">
+            Записаться
+        </a>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="subtitle">
+                    BEAUTY • STYLE • ELEGANCE
+                </p>
+                <h1>
+                    Твоя красота.
+                    
+
+                    Твоя гармония.
+                </h1>
+                <p class="hero-description">
+                    Пространство красоты, где каждая деталь
+                    создана для твоего удовольствия.
+                </p>
+                <a href="#services" class="main-button">
+                    Открыть мир красоты
+                </a>
+            </div>
+            <div class="hero-decoration">
+                <span>É</span>
+            </div>
+        </section>
+        <section class="about" id="about">
+            <p class="subtitle">WELCOME TO ÉLÉGANCE</p>
+            <h2>Красота начинается с заботы о себе</h2>
+            <p>
+                ÉLÉGANCE — место, где профессиональный уход,
+                эстетика и внимание к деталям создают
+                особенную атмосферу.
+            </p>
+        </section>
+        <section class="services" id="services">
+            <p class="subtitle">OUR SERVICES</p>
+            <h2>Наши услуги</h2>
+            <div class="service-list">
+                <div class="service-card">
+                    <span>01</span>
+                    <h3>Маникюр</h3>
+                    <p>Уход и безупречный стиль для твоих рук.</p>
+                    <strong>от 2 000 ₽</strong>
+                </div>
+                <div class="service-card">
+                    <span>02</span>
+                    <h3>Уход за волосами</h3>
+                    <p>Красота и здоровье твоих волос.</p>
+                    <strong>от 3 000 ₽</strong>
+                </div>
+                <div class="service-card">
+                    <span>03</span>
+                    <h3>Макияж</h3>
+                    <p>Подчеркнём твою естественную красоту.</p>
+                    <strong>от 2 500 ₽</strong>
+                </div>
+            </div>
+        </section>
+        <section class="gallery" id="gallery">
+
+    <p class="subtitle">OUR ATMOSPHERE</p>
+
+    <h2>Место твоего вдохновения</h2>
+
+    <p>Здесь каждая деталь наполнена эстетикой. Здесь время принадлежит тебе.</p>
+
+    <div class="gallery-grid">
+
+    <div class="gallery-card">
+
+        <img src="images/beauty1.jpg" alt="Маникюр">
+
+        <h3>Искусство красоты</h3>
+
+    </div>
+
+    <div class="gallery-card">
+
+        <img src="images/beauty2.jpg" alt="Интерьер салона">
+
+        <h3>Атмосфера уюта</h3>
+
+    </div>
+
+    <div class="gallery-card">
+
+        <img src="images/beauty3.jpg" alt="Макияж и косметика">
+
+        <h3>Ритуалы ухода</h3>
+
+    </div>
+
+</div>
+
+</section>
+        <section class="contacts" id="contacts">
+            <p class="subtitle">CONTACT US</p>
+            <h2>Время уделить внимание себе</h2>
+            <p>Мы будем рады видеть тебя в ÉLÉGANCE.</p>
+            <form id="booking-form" class="booking-form">
+
+    <input
+
+        type="text"
+
+        id="client-name"
+
+        placeholder="Твоё имя"
+
+        required
+
+    >
+
+    <input
+
+        type="tel"
+
+        id="client-phone"
+
+        placeholder="Номер телефона"
+
+        required
+
+    >
+
+    <select id="client-service" required>
+
+        <option value="">Выбери услугу</option>
+
+        <option value="Маникюр">Маникюр</option>
+
+        <option value="Макияж">Макияж</option>
+
+        <option value="Уход за лицом">Уход за лицом</option>
+
+    </select>
+
+    <button type="submit" class="main-button">
+
+        Оставить заявку
+
+    </button>
+
+</form>
+
+<p id="booking-message"></p>
+
+
+
+
+
+
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 ÉLÉGANCE. Все права защищены.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
